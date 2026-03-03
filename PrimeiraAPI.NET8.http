@@ -1,0 +1,6 @@
+@PrimeiraAPI.NET8_HostAddress = http://localhost:5027
+
+GET {{PrimeiraAPI.NET8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
